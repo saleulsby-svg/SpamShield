@@ -1,0 +1,4 @@
+image_url,vehicle_type,make,model
+https://example.com/car1.jpg,car,BMW,X5
+https://example.com/car2.jpg,car,Audi,A4
+https://example.com/moto1.jpg,motorcycle,Yamaha,MT-07
